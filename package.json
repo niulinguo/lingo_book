@@ -10,7 +10,7 @@
   "author": "lingo",
   "license": "ISC",
   "dependencies": {
-    "@antv/g2": "^4.0.11-beta.0"
+    "@antv/g2": "^4.2.12"
   },
   "devDependencies": {
     "html-minifier": "^4.0.0"
